@@ -20,6 +20,11 @@
 
 ### 🛠️ Technical Skills
 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,python,arduino,vscode,github&perline=5" />
+</p>
+
+
 **Programming Languages**
 
 - C
