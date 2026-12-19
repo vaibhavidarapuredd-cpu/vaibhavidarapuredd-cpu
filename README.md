@@ -64,6 +64,14 @@
 
 ### 🌐 Connect With Me
 
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=vaibhavidarapuredd-cpu&show_icons=true&theme=tokyonight" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vaibhavidarapuredd-cpu&layout=compact&theme=tokyonight" height="160" />
+</p>
+
+
 - GitHub: [@vaibhavidarapuredd-cpu](https://github.com/vaibhavidarapuredd-cpu)
 
 ---
